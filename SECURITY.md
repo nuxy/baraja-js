@@ -4,7 +4,10 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.x     | :white_check_mark: |
+| 1.1.x   | :x:                |
+| 1.2.x   | :x:                |
+| 1.3.x   | :x:                |
+| 1.4.x   | :white_check_mark: |
 
 ## Frequency of updates
 

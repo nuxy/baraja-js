@@ -27,3 +27,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 ## [1.3.4] - 2026-12-19
 
 - Upgraded outdated NPM packages / NPM security updates
+
+## [1.4.0] - 2026-12-19
+
+- Upgraded SASS to v2 major release
+- Upgraded ESLint to v10 major release
+- Upgraded @node-minify to v11 major release
+- Upgraded Babel to v8 major release
