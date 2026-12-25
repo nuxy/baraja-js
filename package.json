@@ -8,7 +8,7 @@
     "lint": "eslint src",
     "minify-css": "node-minify --compressor clean-css --input 'dist/baraja.css' --output 'dist/baraja.min.css'",
     "minify-js": "node-minify --compressor uglify-js --input 'dist/baraja.js' --output 'dist/baraja.min.js'",
-    "prepack": "npm run build",
+    "prepack": "npm run build && npm run lint",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
